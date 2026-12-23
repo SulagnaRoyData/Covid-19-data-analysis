@@ -77,7 +77,3 @@ The CSV has 209 rows and 16 columns, including country/region, continent, popula
 - Matplotlib
 - Seaborn
 - Jupyter Notebook / Google Colab
-
-## Author
-
-Add your preferred public name and course details here if you want. Do **not** publish student registration numbers, university roll numbers, email addresses, or other private identifiers.
