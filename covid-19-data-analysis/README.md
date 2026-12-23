@@ -16,7 +16,6 @@ covid-19-data-analysis/
 │   └── worldometer_data.csv
 ├── notebooks/
 │   └── COVID_19_Data_Analysis.ipynb
-├── .gitignore
 ├── README.md
 └── requirements.txt
 ```
